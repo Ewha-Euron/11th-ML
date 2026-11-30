@@ -1,7 +1,7 @@
 # 11th-ML
 
 ## 📢 발표 안내
-- 📚 [발표 자료] - 
+- 📚 [발표 자료] - [Week13_ML3팀_발표자료.pdf](https://github.com/user-attachments/files/35628382/Week13_ML3._.pdf)
 - 발표자: 3팀(구연우, 최윤서, 송영은)
 - 파머완 8장. 텍스트 분석 - Part 2(8.6장 ~ 8.9장)  
   - 토픽 모델링
