@@ -1,7 +1,9 @@
 # 11th-ML
 
 ## 📢 발표 안내
-- 📚 [발표 자료] - 
+
+- 📚 [발표 자료] - [Euron_Week16.pdf](https://github.com/user-attachments/files/36648722/Euron_Week16.pdf)
+
 - 발표자: 4팀(이서윤, 김서현, 조윤서)
 - 파머완 9장
   - 추천 시스템 개요
